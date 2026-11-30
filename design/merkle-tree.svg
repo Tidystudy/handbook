@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 504 262" width="504" height="262" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="12">
+<title>Merkle tree over four values</title>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9198a1"/></marker></defs>
+<rect width="504" height="262" rx="8" fill="#0d1117"/>
+<rect x="16" y="16" width="112" height="42" rx="4" fill="#161b22" stroke="#6e7681" stroke-width="1"/>
+<text x="72" y="34" text-anchor="middle" fill="#e6edf3" font-size="9.6">x₁: 217 · age · 19</text>
+<text x="72" y="48" text-anchor="middle" fill="#9198a1" font-size="9.6">+ random value s₁</text>
+<line x1="72" y1="58" x2="72" y2="84" stroke="#9198a1" stroke-width="1.2" stroke-dasharray="3 3" marker-end="url(#ar)"/>
+<rect x="16" y="86" width="112" height="26" rx="4" fill="#161b22" stroke="#6e7681" stroke-width="1"/>
+<text x="72" y="103" text-anchor="middle" fill="#e6edf3" font-size="10.5">h₁ = H(s₁ ‖ x₁)</text>
+<rect x="136" y="16" width="112" height="42" rx="4" fill="#161b22" stroke="#6e7681" stroke-width="1"/>
+<text x="192" y="34" text-anchor="middle" fill="#e6edf3" font-size="9.6">x₂: 217 · shift · night</text>
+<text x="192" y="48" text-anchor="middle" fill="#9198a1" font-size="9.6">+ random value s₂</text>
+<line x1="192" y1="58" x2="192" y2="84" stroke="#9198a1" stroke-width="1.2" stroke-dasharray="3 3" marker-end="url(#ar)"/>
+<rect x="136" y="86" width="112" height="26" rx="4" fill="#161b22" stroke="#6e7681" stroke-width="1"/>
+<text x="192" y="103" text-anchor="middle" fill="#e6edf3" font-size="10.5">h₂ = H(s₂ ‖ x₂)</text>
+<rect x="256" y="16" width="112" height="42" rx="4" fill="#161b22" stroke="#6e7681" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="312" y="34" text-anchor="middle" fill="#9198a1" font-size="9.6">x₃: 311 · age</text>
+<text x="312" y="48" text-anchor="middle" fill="#9198a1" font-size="9.6">deleted</text>
+<line x1="312" y1="58" x2="312" y2="84" stroke="#9198a1" stroke-width="1.2" stroke-dasharray="3 3" marker-end="url(#ar)"/>
+<rect x="256" y="86" width="112" height="26" rx="4" fill="#161b22" stroke="#6e7681" stroke-width="1"/>
+<text x="312" y="103" text-anchor="middle" fill="#e6edf3" font-size="10.5">h₃ = H(s₃ ‖ x₃)</text>
+<rect x="376" y="16" width="112" height="42" rx="4" fill="#161b22" stroke="#6e7681" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="432" y="34" text-anchor="middle" fill="#9198a1" font-size="9.6">x₄: 311 · shift</text>
+<text x="432" y="48" text-anchor="middle" fill="#9198a1" font-size="9.6">deleted</text>
+<line x1="432" y1="58" x2="432" y2="84" stroke="#9198a1" stroke-width="1.2" stroke-dasharray="3 3" marker-end="url(#ar)"/>
+<rect x="376" y="86" width="112" height="26" rx="4" fill="#161b22" stroke="#6e7681" stroke-width="1"/>
+<text x="432" y="103" text-anchor="middle" fill="#e6edf3" font-size="10.5">h₄ = H(s₄ ‖ x₄)</text>
+<rect x="70" y="142" width="124" height="26" rx="4" fill="#161b22" stroke="#6e7681" stroke-width="1"/>
+<text x="132" y="159" text-anchor="middle" fill="#e6edf3" font-size="10.5">h₁₂ = H(h₁ ‖ h₂)</text>
+<rect x="310" y="142" width="124" height="26" rx="4" fill="#161b22" stroke="#6e7681" stroke-width="1"/>
+<text x="372" y="159" text-anchor="middle" fill="#e6edf3" font-size="10.5">h₃₄ = H(h₃ ‖ h₄)</text>
+<line x1="72" y1="112" x2="118" y2="140" stroke="#9198a1" stroke-width="1.2" stroke-dasharray="3 3" marker-end="url(#ar)"/>
+<line x1="192" y1="112" x2="146" y2="140" stroke="#9198a1" stroke-width="1.2" stroke-dasharray="3 3" marker-end="url(#ar)"/>
+<line x1="312" y1="112" x2="358" y2="140" stroke="#9198a1" stroke-width="1.2" stroke-dasharray="3 3" marker-end="url(#ar)"/>
+<line x1="432" y1="112" x2="386" y2="140" stroke="#9198a1" stroke-width="1.2" stroke-dasharray="3 3" marker-end="url(#ar)"/>
+<rect x="164" y="198" width="176" height="28" rx="4" fill="#161b22" stroke="#58a6ff" stroke-width="1.6"/>
+<text x="252" y="216" text-anchor="middle" fill="#e6edf3" font-size="10.5">root hash r = H(h₁₂ ‖ h₃₄)</text>
+<line x1="132" y1="168" x2="226" y2="196" stroke="#9198a1" stroke-width="1.2" stroke-dasharray="3 3" marker-end="url(#ar)"/>
+<line x1="372" y1="168" x2="278" y2="196" stroke="#9198a1" stroke-width="1.2" stroke-dasharray="3 3" marker-end="url(#ar)"/>
+<text x="252" y="248" text-anchor="middle" fill="#9198a1" font-size="10">Case 311 withdrew: x₃, x₄, s₃, s₄ are deleted. h₃ and h₄ stay, r is unchanged.</text>
+</svg>

@@ -1,0 +1,28 @@
+# Checks that the ADR index is up to date and that no relative link is broken.
+# Takes a few seconds.
+# The action is pinned to a commit. The comment names the release.
+name: check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  docs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Write the ADR index again and compare
+        run: |
+          python3 adr/make-index.py
+          git diff --exit-code -- adr/README.md
+
+      - name: Check relative links
+        run: python3 tools/check-links.py
